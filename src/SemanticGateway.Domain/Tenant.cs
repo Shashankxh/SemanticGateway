@@ -1,6 +1,6 @@
 ﻿namespace SemanticGateway.Domain;
 
-public class Class1
+public class Tenantgit
 {
 
 }

@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\SemanticGateway.Core\SemanticGateway.Core.csproj" />
+    <ProjectReference Include="..\SemanticGateway.Core\SemanticGateway.Shared.csproj" />
     <ProjectReference Include="..\SemanticGateway.Application\SemanticGateway.Application.csproj" />
   </ItemGroup>
 

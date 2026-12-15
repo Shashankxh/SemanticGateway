@@ -2,7 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/SemanticGateway.Api/SemanticGateway.Api.csproj" />
     <Project Path="src/SemanticGateway.Application/SemanticGateway.Application.csproj" />
-    <Project Path="src/SemanticGateway.Core/SemanticGateway.Core.csproj" />
+    <Project Path="src/SemanticGateway.Core/SemanticGateway.Shared.csproj" />
     <Project Path="src/SemanticGateway.Domain/SemanticGateway.Domain.csproj" />
     <Project Path="src/SemanticGateway.Infrastructure/SemanticGateway.Infrastructure.csproj" />
   </Folder>
