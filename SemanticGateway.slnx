@@ -2,8 +2,10 @@
   <Folder Name="/src/">
     <Project Path="src/SemanticGateway.Api/SemanticGateway.Api.csproj" />
     <Project Path="src/SemanticGateway.Application/SemanticGateway.Application.csproj" />
-    <Project Path="src/SemanticGateway.Core/SemanticGateway.Shared.csproj" />
     <Project Path="src/SemanticGateway.Domain/SemanticGateway.Domain.csproj" />
     <Project Path="src/SemanticGateway.Infrastructure/SemanticGateway.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="SemanticGateway/SemanticGateway.UnitTests.csproj" Id="92021c27-d9ef-475b-8dbe-e2aa33d37d73" />
   </Folder>
 </Solution>
